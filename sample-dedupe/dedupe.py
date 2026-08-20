@@ -26,8 +26,8 @@ class CSVDedupe:
             con.execute(query)
 
 deduplicator = CSVDedupe(
-    "TTW_scrubbed.csv",
     "CATI_scrubbed.csv",
+    "TTW_scrubbed.csv",
     "CATI_deduped.csv")
 
 deduplicator.deduplicate()
