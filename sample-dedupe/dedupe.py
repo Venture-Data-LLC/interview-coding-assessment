@@ -1,5 +1,3 @@
-import time
-
 import duckdb
 import logging
 import time
@@ -98,11 +96,10 @@ class CSVDedupe:
         logger.info("=" * 50)
 
 
-if __name__ == "__main__":
 
-    csv_dedupe = CSVDedupe(
+csv_dedupe = CSVDedupe(
     source_csv = "CATI_scrubbed.csv",
     comparison_csv = "TTW_scrubbed.csv",
     deduped_csv = "CATI_deduped.csv")
 
-    csv_dedupe.deduplicate()
+csv_dedupe.deduplicate()
