@@ -1,8 +1,6 @@
 import duckdb
 import logging
 import time
-from pathvalidate import sanitize_filename
-
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -10,9 +8,9 @@ logger = logging.getLogger(__name__)
 
 class CSVDedupe:
     def __init__(self, source_csv, comparison_csv, deduped_csv ):
-        self.source_csv = sanitize_filename(source_csv)
-        self.comparison_csv = sanitize_filename(comparison_csv)
-        self.deduped_csv = sanitize_filename(deduped_csv)
+        self.source_csv = source_csv
+        self.comparison_csv = comparison_csv
+        self.deduped_csv = deduped_csv
 
         self.source_count = 0
         self.deduped_count = 0

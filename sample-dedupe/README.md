@@ -57,10 +57,11 @@ Place your completed code and documentation in this folder (`sample-dedupe/`):
 ## Assumptions
 
 1. Dedupe.py and the csv files will be located in the same folder.
-2. Python 3 and external dependencies (Duckdb, pathvalidate) are installed.
+2. Python 3 and external dependencies (Duckdb) are properly installed.
 3. Cell and Landline are the only relevant columns, the script is not expected to deduplicate other datasets/types.
 4. Phone numbers will always be formatted as #############.
 5. The script will be expected to operate on large datasets.
+6. SQL query injections are not a concern.
 
 ## Operation Instructions
 
