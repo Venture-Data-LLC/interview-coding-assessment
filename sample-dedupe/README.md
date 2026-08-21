@@ -51,3 +51,26 @@ Place your completed code and documentation in this folder (`sample-dedupe/`):
 - **Accuracy:** Did your script catch all duplicate phone matches between the two studies?
 - **Code Clarity & Documentation:** Is your code well-structured, readable, and self-documenting?
 - **Performance & Efficiency:** How cleanly does your logic handle loading and searching across large datasets (~100k rows)?
+
+---
+
+## Assumptions
+
+1. Dedupe.py and the csv files will be located in the same folder.
+2. Python 3 and external dependencies (Duckdb) are properly installed.
+3. Cell and Landline are the only relevant columns, the script is not expected to deduplicate other datasets/types.
+4. Phone numbers will always be formatted as #############.
+5. The script will be expected to operate on large datasets.
+6. SQL query injections are not a concern.
+
+## Operation Instructions
+
+- **Terminal/Command Prompt:** 
+  - Navigate to the folder where Dedupe.py is located.
+  - Type 'python dedupe.py' into the cli
+  - Hit 'Enter'
+        
+- **IDE:**
+  - Open the sample-dedupe folder.
+  - Select dedupe.py.
+  - Click 'Run'.

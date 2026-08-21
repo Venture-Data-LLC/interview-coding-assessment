@@ -1,0 +1,10 @@
+[project]
+name = "sample-dedupe"
+version = "0.1.0"
+description = "A DuckDB-based tool for deduplicating large CSV files by phone number."
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "duckdb>=1.0.0",
+]
