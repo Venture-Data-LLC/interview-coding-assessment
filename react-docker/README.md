@@ -68,3 +68,29 @@ Place all files for this problem in this directory (`react-docker/`):
 - **Modern React Fundamentals:** Clean state management, clear component structure, and proper use of JSX and hooks.
 - **Tooling Adaptability:** How effectively you approach learning new concepts (like Docker containerization) and follow documentation.
 - **Documentation & Reproducibility:** Clear, easy-to-follow instructions in your README for building and running your application.
+
+
+## To Run the React App Locally
+
+1. Install Node.js via their website, `choco install nodejs` or `nvm install -lts`. (These may require their own installations)
+2. In terminal, navigate to the project directory and install dependencies using `npm install`.
+   - node.js
+   - react
+   - react-dom
+   - react-scripts
+3. In terminal, type `npm start`.
+4. Hit 'Enter'.
+
+## To Build and Run Docker Container
+
+1. Install Docker Desktop
+2. In terminal, navigate to the project directory.
+3. Run `docker build -t react-docker .` to build the container.
+4. Run `docker run -p 8080:8080 react-docker` to run the container.
+5. Navigate to localhost:8080 in a browser.
+
+## To Access Published Image
+
+- Run `docker pull westleya/react-docker:1.0.0` 
+    OR
+- Go to https://hub.docker.com/r/westleya/react-docker/tags
